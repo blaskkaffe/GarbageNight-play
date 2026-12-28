@@ -1,2 +1,9 @@
-# GarbageNight-play
-A game about getting shit done
+# Garbage Night 追垃圾車
+
+### [▶ Play 開始玩](https://blaskkaffe.github.io/GarbageNight-play/)
+
+[![Garbage Night](cover.jpg)](https://blaskkaffe.github.io/GarbageNight-play/)
+
+A first-person night in the alleys of Taipei. Sort the rubbish, get downstairs, follow the music and catch the garbage truck. In English and Taiwanese Mandarin, for phones and computers. The first visit downloads about 38 MB.
+
+This repository holds only the built game. It is **not open source**: all rights reserved, see [LICENSE](LICENSE). Third-party parts are credited in [NOTICES.md](NOTICES.md).
