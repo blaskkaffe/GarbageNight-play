@@ -8,7 +8,7 @@
 | Transcription used for "A Maiden's Prayer" | Narodowy Instytut Fryderyka Chopina, polishscores.org | CC BY 4.0 |
 | Lettering on signs and labels | Font families from Fontsource | SIL OFL 1.1 |
 | Speech | MeloTTS (MIT), Kokoro and ZipVoice (Apache 2.0) through sherpa-onnx, then edited | see left |
-| Mesh simplification during the build | meshoptimizer | MIT |
+| Mesh simplification and packing, decoder included in the game | meshoptimizer | MIT |
 | Dreamcast disc | KallistiOS | KOS licence |
 
 All shop names, signs and people are invented.
